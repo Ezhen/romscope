@@ -1,0 +1,26 @@
+[project]
+name = "romscope"
+version = "0.1.0"
+description = "ROMS-centric model output visualization toolbox (grids, forcings, stations, sediment/bed-state maps)"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "netCDF4",
+    "cartopy",
+    "cmocean",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["romscope*"]
+
+[tool.setuptools.package-data]
+romscope = ["data/*.csv"]

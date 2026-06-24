@@ -1,0 +1,30 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging artifacts
+*.egg-info/
+build/
+dist/
+
+# pytest
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Common output locations -- generated figures shouldn't be tracked
+# alongside the code that makes them (remove these lines if you
+# specifically want example outputs committed)
+*.png
+*.json
+!tests/**/*.json
+
+# Virtual environments
+.venv/
+venv/
+env/

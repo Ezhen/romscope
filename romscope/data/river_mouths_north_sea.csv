@@ -1,0 +1,28 @@
+# Static metadata for river mouths plotted on the North Sea grid map.
+# Grid (x,e) indices are NOT stored here -- they are read at runtime from
+# the river forcing NetCDF's 'river_Xposition'/'river_Eposition' variables,
+# and matched to these rows BY POSITION (row order must match the NetCDF's
+# river dimension order). load_river_mouths checks this count at runtime
+# and raises if it does not match.
+#
+# label_dx / label_dy: offset in map projection units (metres) for the
+# river name annotation, chosen by eye to avoid overlap on the standard
+# North Sea domain. Re-tune if the map extent or figure size changes.
+name,label_dx,label_dy
+Thames,-140000,-70000
+Scheldt,60000,0
+Rhine&Maas,60000,0
+Seine,60000,-40000
+Ems,0,-100000
+Elbe,60000,0
+Weser,0,-80000
+Ness,-90000,-90000
+Tay,-140000,30000
+Humber,-140000,-70000
+Wash,-140000,-60000
+Forth,-140000,0
+Tweed,-140000,-70000
+Tyne,-140000,0
+Otra,0,60000
+Glomma,-120000,60000
+IJssel,-100000,60000

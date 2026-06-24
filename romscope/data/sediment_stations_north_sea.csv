@@ -1,0 +1,16 @@
+# Sediment monitoring stations along a North Sea transect (O/D/C/F series).
+# NOTE: source script had this station's name as the typo '0190' (digit
+# zero) instead of 'O190' (letter O) -- visible in at least one published
+# figure (Mud_content_with_stations.pdf). Corrected here; check any
+# archived figures using the old script if exact-name continuity matters.
+name,lon,lat
+O100,4.342,54.149
+O135,4.047,54.419
+O190,3.686,54.875
+D240,3.161,55.173
+C300,2.384,55.623
+C380,1.599,56.069
+C450,0.685,56.587
+C545,0.579,57.360
+F640,0.525,58.200
+F695,0.511,58.839
